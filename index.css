@@ -1,0 +1,324 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+
+*{
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.father{
+    width: 100%;
+    height: 700px;
+    background: #0B1902;
+    margin-bottom: 50px;
+    overflow: hidden;
+}
+.btn{
+    padding: 16px 24px;
+    border-radius: 10px;
+    font-size: 18px;
+    -webkit-transition: .3s ease-in-out;
+    -o-transition: .3s ease-in-out;
+    transition: .3s ease-in-out;
+    color: #0B1902;
+    background: #9DE03F;
+    border: 2px solid #9DE03F;
+
+}
+
+.btn-border{
+    border: 2px solid #9DE03F;
+    color: #0B1902;
+
+}
+
+.btn:hover{
+    background: #0B1902;
+    color: #9DE03F;
+    border: 2px solid #9DE03F;
+}
+
+.btn-border:hover{
+    background: #0B1902;
+    color: #9DE03F;
+    cursor:pointer;
+    border:none ;
+    border: 2px solid #9DE03F   ;
+}
+
+
+
+.ota{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    padding: 40px;
+
+}
+
+
+.hero__title {
+    color: #9DE03F;
+    font-size: 70px;
+    line-height: 66px;
+    margin-bottom: 10px;
+    font-family: "Gasoek One", sans-serif;
+    font-weight: 500;
+    line-height: 100% ;
+/* mana fontt */
+}
+.father__img{
+    width: 900px;
+    height: 900px;
+}
+
+.father__card{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+}   
+.hero__text{
+    color: #9DE03F;
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-family: "Roboto", sans-serif;
+
+
+}
+.uncle__title {
+    color: #0B1902;
+    font-size: 70px;
+    margin-bottom: 18px;
+    font-family: "Gasoek One", sans-serif;
+    font-weight: 500;
+    line-height: 100% ;
+}
+.uncle__strong{
+    color: #9DE03F;
+    font-size: 70px;
+    font-weight: 900;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    line-height: 70px;
+}
+.uncle__text{
+    color: #0B1902;
+    margin-bottom: 20px;
+        font-family: "Roboto", sans-serif;
+}
+
+.aunt__list{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex       ;
+    gap: 10px;
+}
+.aunt__title{
+    color: #9DE03F;
+    font-size: 70px;
+    font-weight: 900;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    line-height: 70px;
+}
+.aunt__text{
+    color: #9DE03F;
+    font-size: 19px;
+}
+.aunt__card{
+    position: absolute;
+    top: 55%;
+    left: 6%;
+}
+.aunt__card2{
+    position: absolute;
+    top: 55%;
+    left: 6%;
+}
+.aunt__item{
+    list-style: none;
+    width: 350px;
+    height: 476px;
+    background-image: url(/1b6262728f4b46f1927af3e9c1b568fc2f7165bd.jpg);
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.aunt__item2{
+    list-style: none;
+    width: 350px;
+    height: 476px;
+    background-image: url(/334a25867997e556b6862b9d4e7cb42bdd249e5e.jpg);
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.into__containefr{
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: distribute;
+        justify-content: space-around;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    margin-bottom: 200px;
+    position: relative;
+    z-index: 1;
+
+}
+.midle__title {
+    color: #0B1902;
+    font-size: 70px;
+    margin-bottom: 6px;
+    font-family: "Gasoek One", sans-serif;
+    font-weight: 500;
+    line-height: 100% ;
+
+}
+.midle__next_title {
+    color: #9DE03F;
+    font-size: 70px;
+    font-family: "Gasoek One", sans-serif;
+    font-weight: 500;
+    line-height: 100% ;
+    margin-bottom: 20px;
+}
+
+.midle__text{
+    color: #0B1902;
+    font-size: 19px;
+    margin-bottom: 20px;
+    font-family: "Roboto", sans-serif;
+
+}
+.midle{
+    text-align: center;
+    margin-bottom: 100px;
+}
+.midle__url{
+    width: 680px;
+    height: 300px;
+    background-image:url(/Vector\ \(12\).png) ;
+    background-repeat: no-repeat;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    
+    margin: 0 auto;
+    margin-bottom: 150px;
+}
+.next__midle-url{
+    width: 100%;
+    height: 1200px;
+    background-image:url(/5100249ec9b8688778e69af2ee202b9f3331f50d\ \(1\).jpg) ;
+    background-repeat: no-repeat;
+    position: relative;    
+}
+.next__midle_title{
+    color: #9DE03F;
+    font-size: 120px;
+    font-family: "Gasoek One", sans-serif;
+    font-weight: 500;
+    line-height: 100% ;
+}
+.next__midle_title2{
+    color: white;
+    font-size: 120px;
+    font-family: "Gasoek One", sans-serif;
+    font-weight: 500;
+    line-height: 100% ;
+}
+.next__midle_card{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 300px;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;  
+    position: absolute;
+    top: 60%;
+    left: 2%;
+}
+.footer{
+    width: 100%;
+    height: 860px;
+    background: hsl(97, 85%, 5%);
+}
+.footer__title{
+    color: #9DE03F;
+    font-size: 30px;
+    font-family: "Gasoek One", sans-serif;
+    font-weight: 500;
+    line-height: 50px ; 
+}
+.footer__card{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    padding: 40px;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+}
+.smoll__card{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 100px;
+    
+}
+.hplore{
+    color: #9DE03F;
+    font-size: 550px;
+    font-weight: 900;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+
+}
+.uncle__father{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: distribute;
+        justify-content: space-around;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+}
+.card{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    gap: 180px;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    color: #9DE03F;
+    font-size: 17px;
+}
+.section1{
+    margin-bottom: 150px;
+}
+.mySlides {display:none;}
